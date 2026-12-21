@@ -45,21 +45,6 @@ services:
       - /data:/data
 
 ###############################################
-# LIDARR - Music
-###############################################
-
-  lidarr:
-    <<: *common-keys
-    container_name: lidarr
-    image: ghcr.io/hotio/lidarr:latest
-    ports:
-      - 8686:8686
-    volumes:
-      - /etc/localtime:/etc/localtime:ro
-      - /docker/appdata/lidarr:/config
-      - /data:/data
-
-###############################################
 # BAZARR - Subtitles
 ###############################################
 
@@ -122,6 +107,22 @@ services:
       - /data/media:/data/media:ro #read-only
     ports:
       - 8096:8096
+   
+  flaresolverr:
+    <<: *common-keys
+    container_name: flaresolverr
+    image: ghcr.io/flaresolverr/flaresolverr:latest
+    environment:
+      - LOG_LEVEL=${LOG_LEVEL:-info}
+      - LOG_FILE=${LOG_FILE:-none}
+      - LOG_HTML=${LOG_HTML:-false}
+      - CAPTCHA_SOLVER=${CAPTCHA_SOLVER:-none}
+    ports:
+      - "${PORT:-8191}:8191"
+    volumes:
+      - /var/lib/flaresolver:/config
+    tmpfs:
+      - /tmp:size=256M,mode=1777
 
 ###############################################
 # ARR Stack Dedicated Network
