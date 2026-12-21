@@ -1,0 +1,66 @@
+# --------------------- #
+#    Generation File    #
+# --------------------- #
+
+# Other generation files to import. (Example: intensive_apps -> ~/.config/rebos/imports/intensive_apps.toml)
+imports = [
+    # "intensive_apps",
+]
+
+# Packages to be installed via the native package manager.
+[managers.system]
+items = [
+    "git",
+    "neovim",
+    "zen-browser-bin",
+    "stow",
+    "zoxide",
+    "zsh",
+    "fzf",
+    "starship",
+    "zoxide",
+		"eza",
+		"mise",
+    "docker",
+    "docker-compose",
+		"gnome-disk-utility",
+		"nodejs",
+		"npm",
+		"keyd",
+		"layan-gtk-theme",
+		"nwg-look",
+		"godot",
+		"noctalia-greeter",
+		"noctalia",
+		"hyprpaper",
+		"hypridle",
+		"swaync",
+		"vicinae-bin",
+		"chatgpt-desktop",
+		"openai-codex",
+		"github-cli",
+		"git-delta",
+		"wl-clipboard",
+		"yt-dlp",
+		"picard",
+		"finamp-bin",
+		"audacity4-bin",
+		"reaper",
+		"pipewire-jack",
+		"noto-fonts-cjk",
+		"noto-fonts-emoji",
+		"noto-fonts-extra",
+		"localsend"
+]
+
+# Packages to be installed via Flatpak.
+[managers.flatpak]
+items = [
+    # "com.github.tchx84.Flatseal",
+]
+
+# Packages to be installed via Cargo.
+[managers.cargo]
+items = [
+    # "bacon",
+]
