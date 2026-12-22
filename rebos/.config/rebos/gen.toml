@@ -50,7 +50,8 @@ items = [
 		"noto-fonts-cjk",
 		"noto-fonts-emoji",
 		"noto-fonts-extra",
-		"localsend"
+		"localsend",
+		"git-lfs"
 ]
 
 # Packages to be installed via Flatpak.
