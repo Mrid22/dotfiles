@@ -51,7 +51,9 @@ items = [
 		"noto-fonts-emoji",
 		"noto-fonts-extra",
 		"localsend",
-		"git-lfs"
+		"git-lfs",
+		"cachyos-gaming-meta",
+		"cachyos-gaming-applications"
 ]
 
 # Packages to be installed via Flatpak.
